@@ -27,4 +27,4 @@ Issues and discussions are welcome once the first repo is public.
 Support and long-term-support (LTS) plans are available for private versions.
 
 ## Licence
-TBD (not chosen yet).
+GNU Affero General Public License (AGPL)
