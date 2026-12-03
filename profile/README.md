@@ -1,4 +1,4 @@
-# Halyard Solutions
+# Halyard Software
 
 We build **Kestrel**, an open-source, self-hosted helpdesk suite. 
 
