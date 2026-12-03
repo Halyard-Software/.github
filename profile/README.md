@@ -11,7 +11,7 @@ Free and completly open source. It has three tiers:
 - **Apps**: everything else, ticketing included. Each app is a PF4J plugin
   shipped as one jar.
 
-**Stack:** Java 21, Spring Boot 4.1, PF4J, MySQL, Redis, Nginx, Docker, Liquibase.
+**Stack:** Java 21, Spring Boot 4.1, PF4J, MongoDB, Redis, Nginx, Docker, Liquibase.
 
 ## Status
 Early design and spike phase. The first milestones are:
