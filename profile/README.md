@@ -1,3 +1,4 @@
+ ![Halyard Logo](logo.png) 
 # Halyard Software
 
 We build **Kestrel**, an open-source, self-hosted helpdesk suite. 
